@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | News homepage</title>
+
+    <style>
+      body {
+        background-color: white;
+
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .container-1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .line {
+        display: flex;
+        font-size: 30px;
+        gap: 380px;
+        justify-content: space-between;
+      }
+      .line-1 {
+        display: flex;
+        gap: 20px;
+        margin-right: 150px;
+        color: hsl(236, 13%, 42%);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        margin-top: 25px;
+      }
+      .container {
+        height: 300px;
+        padding-right: 20px;
+      }
+
+      .container-2 {
+        width: 350px;
+        height: 450px;
+        background-color: black;
+      }
+      .together {
+        display: flex;
+      }
+      .text {
+        color: hsl(35, 77%, 62%);
+        font-size: 30px;
+        padding-left: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: 25px;
+      }
+      .text-1 {
+        color: white;
+        padding-left: 25px;
+        padding-right: 25px;
+        font-size: 15px;
+        padding-bottom: 30px;
+        border-bottom: 1px solid gray;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      small {
+        color: hsl(236, 13%, 42%);
+      }
+      .line-2 {
+        display: flex;
+        padding-left: 1px;
+        gap: 20px;
+      }
+      .first-l {
+        width: 200px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: -80px;
+      }
+      .second-l {
+        width: 330px;
+        margin-top: -65px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .card {
+        display: flex;
+        gap: 10px;
+        padding-top: 30px;
+      }
+      .card-1 {
+        flex-direction: column;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      .card img {
+        width: 90px;
+        height: 110px;
+        margin-left: -25px;
+      }
+      .card h1 {
+        color: hsl(5, 85%, 63%);
+        margin-top: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .card p {
+        width: 190px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: -10px;
+      }
+      button {
+        width: 150px;
+        min-height: 30px;
+        background-color: hsl(5, 85%, 63%);
+        border: none;
+      }
+      button:hover {
+        background-color: black;
+        color: white;
+      }
+    </style>
+    <div class="container-1">
+      <div class="line">
+        <p><strong>W.</strong></p>
+        <div class="line-1">
+          <p><small>Home</small></p>
+          <p><small>New</small></p>
+          <p><small>Popular</small></p>
+          <p><small>Trending</small></p>
+          <p><small> Categories </small></p>
+        </div>
+      </div>
+      <div class="together">
+        <div class="row">
+          <div class="container">
+            <img
+              src="assets/images/image-web-3-desktop.jpg"
+              alt="deskot"
+              width="550px"
+            />
+          </div>
+
+          <div class="line-2">
+            <div class="first-l">
+              <h1><strong>The Bright Future of Web 3.0?</strong></h1>
+            </div>
+            <div class="second-l">
+              <p>
+                We dive into the next evolution of the web that claims to put
+                the power of the platforms back into the hands of the people.
+                But is it really fulfilling its promise?
+              </p>
+              <button>READ MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="container-2">
+          <p class="text"><strong>New</strong></p>
+          <div class="text-1">
+            <p>
+              <strong>Hydrogen VS Electric</strong>
+            </p>
+            <p>
+              <small>Will hydrogen-fueled cars ever catch up to EVs?</small>
+            </p>
+          </div>
+          <div class="text-1">
+            <p>
+              <strong>The Downsides of AI Artistry</strong>
+            </p>
+            <p>
+              <small
+                >What are the possible adverse effects of on-demand AI image
+                generation?</small
+              >
+            </p>
+          </div>
+          <div class="text-1">
+            <p>
+              <strong>Is VC Funding Drying Up?</strong>
+            </p>
+            <p>
+              <small
+                >Private funding by VC firms is down 50% YOY. We take a look at
+                what that means.</small
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img
+          src="assets/images/image-retro-pcs.jpg"
+          alt="restro"
+          width="80px"
+        />
+        <div class="card-1">
+          <h1>01</h1>
+          <p>
+            <strong>Reviving Retro</strong><br /><small
+              >What happens when old PCs are given modern upgrades?</small
+            >
+          </p>
+        </div>
+
+        <img
+          src="assets/images/image-top-laptops.jpg"
+          alt="laptop"
+          width="80px"
+        />
+        <div class="card-1">
+          <h1>02</h1>
+          <p>
+            <strong>Top 10 Laptops of 2022</strong><br /><small
+              >Our best picks for various needs and budgets</small
+            >
+          </p>
+        </div>
+
+        <img
+          src="assets/images/image-gaming-growth.jpg"
+          alt="grow"
+          width="80px"
+        />
+        <div class="card-1">
+          <h1>03</h1>
+          <p>
+            <strong>The Growth of Gaming</strong><br /><small
+              >How the pandemic has sparked fresh opportunities.</small
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </head>
+  <body></body>
+</html>
